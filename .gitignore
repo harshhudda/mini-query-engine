@@ -1,0 +1,10 @@
+*.exe
+*.out
+*.o
+*.obj
+qe_data/
+test_qe_data/
+*.db
+*.log
+*.tmp
+.vscode/
