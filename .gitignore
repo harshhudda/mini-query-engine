@@ -2,6 +2,8 @@
 *.out
 *.o
 *.obj
+/main
+/tests
 qe_data/
 test_qe_data/
 *.db
